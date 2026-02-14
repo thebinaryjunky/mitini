@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link rel="manifest" href="/manifest.json" />
+    <meta name="theme-color" content="#2e7d32" />
+
+    <!-- iOS Support -->
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="apple-mobile-web-app-title" content="TreeMap" />
+    <link rel="apple-touch-icon" href="/icons/icon-192.png" />
+    <title>Tree Planting Map</title>
+
+    <!-- Leaflet CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+    <!-- Map -->
+    <div id="map"></div>
+
+    <!-- Bottom Sheet Form -->
+    <div class="sheet">
+        <div class="handle"></div>
+
+        <form id="treeForm">
+            <h2>Plant Trees</h2>
+
+            <label>
+                Tree Type
+                <select id="treeType" required>
+                    <option value="">Select type</option>
+                    <option>Acacia</option>
+                    <option>Pine</option>
+                    <option>Palm</option>
+                </select>
+            </label>
+
+            <label>
+                Number of Trees
+                <input type="number" id="count" min="1" required />
+            </label>
+
+            <button type="submit">Submit</button>
+        </form>
+    </div>
+
+    <!-- Leaflet JS -->
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="app.js"></script>
+</body>
+
+</html>
